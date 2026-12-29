@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ro"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InfoStat — Statistici de vizite pentru site-ul tău / Visit statistics for your website</title>
-<meta name="description" content="InfoStat gratuit pentru Android: statistici de vizite ca StatCounter, banner mare/mic/invizibil, bannere pe pagini cu statistici separate, RO/EN.">
+<meta name="description" content="InfoStat gratuit pentru Android: statistici de vizite ca StatCounter, banner mare/mic/invizibil, bannere pe pagini, statistici detaliate IP/țară/județ/oraș la fiecare accesare și click, RO/EN.">
 <style>
 :root{--navy:#070b24;--navy2:#0d1440;--purple:#7c3aed;--pink:#ec4899;--green:#22c55e;--yellow:#facc15;--text:#f5f7ff;--muted:#b9c2e8;--card:rgba(255,255,255,.06);--border:rgba(255,255,255,.14)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
@@ -41,7 +41,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 50px;line-height:1
 <h1>Info<span class="grad">Stat</span></h1>
 <p class="sub" data-i18n="sub">Statistici de vizite pentru site-ul tău, ca StatCounter: pui un banner pe site și vezi în aplicație câți oameni vin azi, de unde vin și ce pagini citesc.</p>
 <div class="cta">
-<a class="btn primary dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoStat-v2.apk" data-i18n="dl">⬇ Descarcă gratuit pentru Android (v2)</a>
+<a class="btn primary dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoStat-v3.apk" data-i18n="dl">⬇ Descarcă gratuit pentru Android (v3)</a>
 <a class="btn ghost" href="#cum" data-i18n="see">Vezi cum merge</a>
 </div>
 <div class="demo"><span class="banner-demo" data-i18n="demo">📊 Vizite: 1.234 • azi: 56 • InfoStat</span></div>
@@ -55,7 +55,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 50px;line-height:1
 <div class="card reveal"><h3 data-i18n="f3T">📈 Vizite azi și total</h3><p data-i18n="f3">Azi, ieri, ultimele 7 și 30 de zile, total, oameni diferiți și grafic pe ultimele 14 zile.</p></div>
 <div class="card reveal"><h3 data-i18n="f4T">🔗 De unde vin oamenii</h3><p data-i18n="f4">Facebook, Google, WhatsApp, Telegram sau direct — plus paginile vizitate, browserele, telefon/computer și limbile.</p></div>
 <div class="card reveal"><h3 data-i18n="f5T">🛡 Panou Admin</h3><p data-i18n="f5">Administratorul vede toate site-urile și bannerele într-un singur loc, protejat cu cod secret.</p></div>
-<div class="card reveal"><h3 data-i18n="f6T">🔒 Fără adrese IP</h3><p data-i18n="f6">Nu salvăm adresele IP ale vizitatorilor. Doar pagina, sursa, browserul și limba.</p></div>
+<div class="card reveal"><h3 data-i18n="f6T">🌍 Detaliat: IP, țară, județ, oraș</h3><p data-i18n="f6">Fiecare accesare și fiecare click se înregistrează cu ora la secundă, țara, județul și orașul. IP-ul întreg se vede doar în panoul Admin, cu cod secret; la useri e mascat.</p></div>
 <div class="card reveal" style="background:linear-gradient(135deg,rgba(236,72,153,.25),rgba(124,58,237,.25))"><h3 data-i18n="f7T">💖 NewsDating</h3><p data-i18n="f7">Cunoaște oameni noi, aproape de tine! Perete, Povești 24h, Grupuri, Filme, Muzică, LIVE și chat. Gratuit pe Android, 18+.</p><p style="margin-top:14px"><a href="https://newtek3.github.io/newsdating/" style="display:inline-block;padding:12px 22px;border-radius:14px;background:linear-gradient(90deg,var(--purple),var(--pink));color:#fff;font-weight:900" data-i18n="f7B">💖 Deschide NewsDating</a></p></div>
 </div>
 
@@ -63,7 +63,7 @@ footer{text-align:center;color:var(--muted);padding:36px 20px 50px;line-height:1
 <div class="steps" data-i18n="steps">1. Descarci aplicația și adaugi site-ul tău.<br>2. Copiezi codul banner și îl pui pe site, în subsol (footer).<br>3. Gata: vizitele apar singure în aplicație.</div>
 
 <p class="note" data-i18n="note">Cinstit, între oameni: statisticile pornesc de la zero din ziua în care pui bannerul și cresc real, la fiecare vizitator. Actualizările aplicației sunt opționale — primești anunț când apare una nouă, cea veche merge în continuare.</p>
-<div class="cta"><a class="btn primary dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoStat-v2.apk" data-i18n="dl2">⬇ Descarcă InfoStat</a></div>
+<div class="cta"><a class="btn primary dl" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoStat-v3.apk" data-i18n="dl2">⬇ Descarcă InfoStat</a></div>
 
 <!-- INFO24-STATS-START -->
 <section id="info24-stats" aria-label="Statistici" style="max-width:980px;margin:34px auto 10px;padding:22px 16px;text-align:center">
@@ -96,15 +96,43 @@ document.querySelectorAll("a.dl").forEach(function(a){a.addEventListener("click"
 <div class="brand" style="justify-content:center;margin-bottom:8px"><span class="globe">📊</span> InfoStat</div>
 <div data-i18n="foot">Știri • Buletine zilnice Teleorman, Olt &amp; Giurgiu — și aplicații gratuite pentru telefon și TV.</div>
 <div><a href="https://info24news.org" style="color:#f9a8d4;font-weight:800">info24news.org</a> · <a href="https://newtek3.github.io/parteneri/" style="color:#7dd3fc;font-weight:800" data-i18n="partners">Parteneri</a> · <a href="https://newtek3.github.io/newsdating/" style="color:#f9a8d4;font-weight:800">💖 NewsDating</a></div>
+<!-- InfoStat v3 -->
+<div id="infostat-is-infostat" style="text-align:center;margin:14px auto 4px"></div>
+<script>
+(function(){
+var c="is-infostat",u="https://dirjolnzbvbnhqnchdxs.supabase.co",k="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRpcmpvbG56YnZibmhxbmNoZHhzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg0NjgzNDYsImV4cCI6MjExNDA0NDM0Nn0.tnrxrZYt6Eub969Po_13d8PxAXS1dKfXc7bbYM8d8Dc",s="mic";
+if(window["__infostat_"+c])return;window["__infostat_"+c]=1;
+var v="";try{v=localStorage.getItem("infostat-v")||"";if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("infostat-v",v)}}catch(e){v="anon"}
+var H={apikey:k,Authorization:"Bearer "+k,"Content-Type":"application/json"};
+try{fetch(u+"/rest/v1/stats_sites",{method:"POST",keepalive:true,headers:Object.assign({Prefer:"resolution=ignore-duplicates,return=minimal"},H),body:JSON.stringify({code:c,name:"InfoStat",url:"https://newtek3.github.io/infostat/"})}).catch(function(){})}catch(e){}
+var geo={ip:"",country:"",country_code:"",region:"",city:""};
+function send(type,target){try{fetch(u+"/rest/v1/stats_hits",{method:"POST",keepalive:true,headers:Object.assign({Prefer:"return=minimal"},H),body:JSON.stringify({site_code:c,path:location.pathname,referrer:document.referrer,user_agent:navigator.userAgent,language:navigator.language,screen:screen.width+"x"+screen.height,visitor_id:v,ip:geo.ip,country:geo.country,country_code:geo.country_code,region:geo.region,city:geo.city,event_type:type,click_target:target||""})}).catch(function(){})}catch(e){}}
+function timeout(ms){return new Promise(function(_,rej){setTimeout(rej,ms)})}
+function geoFrom(j){if(j&&j.success&&j.ip){geo={ip:j.ip||"",country:j.country||"",country_code:j.country_code||"",region:j.region||"",city:j.city||""};try{sessionStorage.setItem("infostat-geo",JSON.stringify(geo))}catch(e){}return true}return false}
+var cached=null;try{cached=JSON.parse(sessionStorage.getItem("infostat-geo")||"null")}catch(e){}
+var geoReady;
+if(cached&&cached.ip){geo=cached;geoReady=Promise.resolve()}
+else{geoReady=Promise.race([fetch("https://ipwho.is/?fields=success,ip,country,country_code,region,city").then(function(r){return r.json()}),timeout(3000)]).then(function(j){if(!geoFrom(j))throw 0}).catch(function(){return Promise.race([fetch("https://ipapi.co/json/").then(function(r){return r.json()}),timeout(3000)]).then(function(j){if(j&&j.ip)geoFrom({success:true,ip:j.ip,country:j.country_name,country_code:j.country_code,region:j.region,city:j.city})}).catch(function(){})})}
+function count(since){var b={p_code:c};if(since)b.p_since=since;return fetch(u+"/rest/v1/rpc/stats_count_for",{method:"POST",headers:H,body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(n){return typeof n==="number"?n:0}).catch(function(){return 0})}
+var lastTotal=null,lastToday=null;
+function show(total,today){lastTotal=total;lastToday=today;var el=document.getElementById("infostat-"+c);if(!el||s==="invizibil")return;var en=(document.documentElement.lang||"ro").slice(0,2)==="en";var txt="\uD83D\uDCCA "+(en?"Visits: ":"Vizite: ")+total+" \u2022 "+(en?"today: ":"azi: ")+today;el.innerHTML='<a href="https://newtek3.github.io/infostat/" target="_blank" rel="noopener" style="display:inline-block;padding:5px 12px;border-radius:999px;background:#141a45;color:#fff;font-family:system-ui,sans-serif;font-size:13px;font-weight:700;text-decoration:none">'+txt+' \u2022 InfoStat</a>'}
+try{new MutationObserver(function(){if(lastTotal!==null)show(lastTotal,lastToday)}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})}catch(e){}
+geoReady.then(function(){send("access","");var d=new Date();d.setHours(0,0,0,0);return Promise.all([count(null),count(d.toISOString())])}).then(function(a){if(a)show(a[0],a[1])}).catch(function(){});
+document.addEventListener("click",function(e){var el=e.target;try{var t=el.closest?el.closest("a,button,[role=button],input,select,textarea"):el;if(!t)t=el;var txt=((t.innerText||t.value||t.getAttribute&&t.getAttribute("aria-label")||"")+"").replace(/\s+/g," ").trim().slice(0,80);var href=t.href||"";var target=(txt||(t.tagName||"click").toLowerCase())+(href?" \u2192 "+href.slice(0,200):"");geoReady.then(function(){send("click",target.slice(0,300))})}catch(err){}},true);
+var lastPath=location.pathname;function nav(){if(location.pathname!==lastPath){lastPath=location.pathname;geoReady.then(function(){send("access","")})}}
+window.addEventListener("popstate",nav);["pushState","replaceState"].forEach(function(m){var orig=history[m];history[m]=function(){var r=orig.apply(this,arguments);setTimeout(nav,0);return r}});
+})();
+</script>
+<!-- /InfoStat -->
 </footer>
 <script>
-const T={en:{badge:"📊 Free • Visit statistics • No account",sub:"Visit statistics for your website, like StatCounter: put a banner on your site and see in the app how many people come today, where they come from and which pages they read.",dl:"⬇ Download free for Android (v2)",see:"See how it works",demo:"📊 Visits: 1,234 • today: 56 • InfoStat",demoNote:"This is how the large banner looks on your site. The numbers above are only an example.",feat:"What it can do",
+const T={en:{badge:"📊 Free • Visit statistics • No account",sub:"Visit statistics for your website, like StatCounter: put a banner on your site and see in the app how many people come today, where they come from and which pages they read.",dl:"⬇ Download free for Android (v3)",see:"See how it works",demo:"📊 Visits: 1,234 • today: 56 • InfoStat",demoNote:"This is how the large banner looks on your site. The numbers above are only an example.",feat:"What it can do",
 f1T:"🏷 Banner your way",f1:"Large banner, small badge, counter only or invisible. Copy the code from the app and put it in your site footer.",
 f2T:"📄 Banners per page",f2:"Each page can have its own banner, with its own separate statistics. See exactly which page brings people.",
 f3T:"📈 Visits today and total",f3:"Today, yesterday, last 7 and 30 days, total, unique people and a chart of the last 14 days.",
 f4T:"🔗 Where people come from",f4:"Facebook, Google, WhatsApp, Telegram or direct — plus visited pages, browsers, phone/computer and languages.",
 f5T:"🛡 Admin panel",f5:"The administrator sees all websites and banners in one place, protected by a secret code.",
-f6T:"🔒 No IP addresses",f6:"We do not store visitors' IP addresses. Only the page, source, browser and language.",
+f6T:"🌍 Detailed: IP, country, county, city",f6:"Every access and every click is recorded with the time to the second, country, county and city. The full IP is visible only in the Admin panel, with the secret code; for users it is masked.",
 f7T:"💖 NewsDating",f7:"Meet new people near you! Wall, 24h Stories, Groups, Movies, Music, LIVE and chat. Free on Android, 18+.",f7B:"💖 Open NewsDating",
 how:"How you start",steps:"1. Download the app and add your website.<br>2. Copy the banner code and put it on your site, in the footer.<br>3. Done: visits appear in the app by themselves.",
 note:"Honestly, between people: statistics start from zero on the day you put the banner and grow for real, with every visitor. App updates are optional — you get a notice when a new one appears, the old one keeps working.",dl2:"⬇ Download InfoStat",
